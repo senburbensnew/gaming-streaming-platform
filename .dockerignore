@@ -1,0 +1,13 @@
+.git
+.gitignore
+node_modules
+**/node_modules
+**/.next
+**/dist
+**/build
+**/*.log
+.env
+.env.*
+!.env.example
+README.md
+media/
